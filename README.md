@@ -33,7 +33,7 @@ Keep the project on a real local disk. Docker cannot bind-mount from cloud-synce
    make run
    ```
 
-Port `8080` (where `ixoncdkingress` serves) is forwarded automatically, and the DocumentDB runs inside the container.
+Port `8020` (where `ixoncdkingress` serves) is forwarded automatically, and the DocumentDB runs inside the container.
 
 ### Local setup
 
